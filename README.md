@@ -1,6 +1,8 @@
 # zKatana-LF
 
-[English](README_en.md)
+> **Z 系开源项目导航**：本项目属于 Z 系开源生态。项目入口 [zpascal.net](https://zpascal.net) · 能力与下载总览 [zpascal.net](https://zpascal.net/) · 桌面工作台 [Z-Studio](https://zpascal.net/zstudio.html) · 开源主页 [GitHub @PassByYou888](https://github.com/PassByYou888) · 问题反馈 [Issues](https://github.com/PassByYou888/zKatana-LF/issues)
+
+> 中文版：[README.md](README.md) | English version: [README_en.md](README_en.md)
 
 **把 projectdiscovery/katana v1.9.0 接入 LingoFuse 语言无关 JSON 协议，并配套完整 Pascal 客户端与 20 个真实应用 Demo 的爬虫/资产测绘引擎。**
 

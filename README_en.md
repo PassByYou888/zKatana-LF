@@ -1,6 +1,6 @@
 # zKatana-LF
 
-[中文](README.md)
+[Chinese](README.md)
 
 **projectdiscovery/katana v1.9.0 behind a language-neutral LingoFuse JSON protocol, with a first-class Pascal client and 20 real-world demos for crawling, URL discovery and security surface mapping.**
 

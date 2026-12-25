@@ -1,0 +1,143 @@
+object frmKatanaSecurityHeaderAudit: TfrmKatanaSecurityHeaderAudit
+  Left = 0
+  Top = 0
+  Caption = '安全响应头审计（zKatana-LF）'
+  ClientHeight = 700
+  ClientWidth = 1000
+  Color = 16448250
+  Font.Height = -19
+  Font.Name = 'Microsoft YaHei UI'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poScreenCenter
+  LCLVersion = '3.0'
+  object pnlHeader: TPanel
+    Left = 0
+    Top = 0
+    Width = 1000
+    Height = 88
+    Align = alTop
+    BevelOuter = bvNone
+    Color = 16053492
+    TabOrder = 0
+    object lblTitle: TLabel
+      Left = 24
+      Top = 12
+      Width = 700
+      Height = 36
+      Caption = '安全响应头审计'
+      Font.Height = -30
+      Font.Name = 'Microsoft YaHei UI'
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblSub: TLabel
+      Left = 24
+      Top = 54
+      Width = 940
+      Height = 22
+      Caption = 'zKatana-LF 实际应用 Demo 1547：页面响应头采样 + 覆盖率 + 风险评分'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+  end
+  object pnlBody: TPanel
+    Left = 0
+    Top = 88
+    Width = 1000
+    Height = 612
+    Align = alClient
+    BevelOuter = bvNone
+    Color = 16448250
+    TabOrder = 1
+    object lblInput1: TLabel
+      Left = 24
+      Top = 14
+      Width = 420
+      Height = 22
+      Caption = '站点入口 URL'
+      ParentColor = False
+    end
+    object edtInput1: TEdit
+      Left = 24
+      Top = 40
+      Width = 640
+      Height = 34
+      TabOrder = 0
+      Text = 'https://www.python.org/'
+    end
+    object lblInput2: TLabel
+      Left = 24
+      Top = 86
+      Width = 420
+      Height = 22
+      Caption = '最多审计页数（1-10）'
+      ParentColor = False
+    end
+    object edtInput2: TEdit
+      Left = 24
+      Top = 112
+      Width = 640
+      Height = 34
+      TabOrder = 1
+      Text = '8'
+    end
+    object btnRun: TButton
+      Left = 696
+      Top = 56
+      Width = 280
+      Height = 58
+      Caption = '审计安全响应头'
+      Default = True
+      OnClick = btnRunClick
+      TabOrder = 2
+    end
+    object lblHint: TLabel
+      Left = 24
+      Top = 160
+      Width = 952
+      Height = 22
+      Caption = '说明：抓取页面并采样响应头，统计 6 个关键安全头的覆盖率与缺失页数，导出 security_headers.csv。'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblStatus: TLabel
+      Left = 24
+      Top = 192
+      Width = 952
+      Height = 26
+      Caption = '就绪：等待执行'
+      Font.Height = -18
+      Font.Style = [fsBold]
+      Font.Color = 1973790
+      ParentColor = False
+      ParentFont = False
+    end
+    object memLog: TMemo
+      Left = 24
+      Top = 228
+      Width = 952
+      Height = 372
+      Anchors = [akLeft, akTop, akRight, akBottom]
+      Font.Height = -16
+      Font.Name = 'Consolas'
+      ParentFont = False
+      ReadOnly = True
+      ScrollBars = ssBoth
+      TabOrder = 3
+      WordWrap = False
+    end
+  end
+  object tmrAuto: TTimer
+    Enabled = False
+    Interval = 600
+    OnTimer = tmrAutoTimer
+    Left = 928
+    Top = 16
+  end
+end

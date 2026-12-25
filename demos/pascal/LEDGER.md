@@ -22,3 +22,10 @@ Backend: projectdiscovery/katana v1.9.0 (Go, MIT). Service: App `Katana`, endpoi
 | 1556 | SurfaceMixBoard | LCL GUI | ok, 6 categories | 1556_zKatana_SurfaceMixBoard.png |
 | 1557 | RemediationPlanner | LCL GUI | ok, P1 4 / P2 2 / P3 2 | 1557_zKatana_RemediationPlanner.png |
 | 1558 | DelphiCompat | Delphi console | 12/12, DELPHI_COMPAT_OK | - |
+
+## 补充 Demo 验收（2026-12-25，1592–1593）
+
+- **1592 BrokenEndpointFinder**：异常端点侦察器：筛出已抓取端点中的 4xx/5xx/抓取错误并导出修复清单；实跑结果：已抓取 10 个端点，发现 1 个异常端点（HTTP 404），导出 broken_endpoints.csv；`DEMO_OK`；截图 `screenshots\1592_zKatana_BrokenEndpointFinder.png`。
+- **1593 HostBudgetPlanner**：主机预算规划器：按主机聚合端点并按占比估算抓取预算；实跑结果：主机 45 个 / 端点 324；预算 12 页，优先 www.python.org（149 端点），导出 host_budget.csv；`DEMO_OK`；截图 `screenshots\1593_zKatana_HostBudgetPlanner.png`。
+
+新增 GUI 均为 `.lfm` + `.pas` 成对实现并通过实机复验，源码与截图已同步到 `demos\pascal\`；Q 盘工作副本保留各自的 `result.json` 与 `run.log`。

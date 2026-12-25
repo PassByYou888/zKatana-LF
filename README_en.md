@@ -2,7 +2,7 @@
 
 [中文](README.md)
 
-**projectdiscovery/katana v1.9.0 behind a language-neutral LingoFuse JSON protocol, with a first-class Pascal client and 18 real-world demos for crawling, URL discovery and security surface mapping.**
+**projectdiscovery/katana v1.9.0 behind a language-neutral LingoFuse JSON protocol, with a first-class Pascal client and 20 real-world demos for crawling, URL discovery and security surface mapping.**
 
 [![GitHub stars](https://img.shields.io/badge/upstream-katana%20%E2%98%8518k-blue)](https://github.com/projectdiscovery/katana)
 ![backend](https://img.shields.io/badge/katana-v1.9.0-green)
@@ -16,7 +16,7 @@
 
 - **Eight business APIs**: `crawl`, `endpoints`, `forms`, `tech`, `security`, `scope`, `sitemap`, `batch`, all sharing one JSON request/response envelope.
 - **Zero-copy blobs**: `save_blob=true` spools the full normalized JSON or sitemap XML and returns path, size and SHA-256; Pascal maps it read-only through `TKatanaBlobView`.
-- **18 real-world demos**: 1 CLI workbench, 16 Lazarus/FPC LCL desktop apps and 1 Delphi console app, all run against live public sites and producing business export files.
+- **20 real-world demos**: 1 CLI workbench, 18 Lazarus/FPC LCL desktop apps and 1 Delphi console app, all run against live public sites and producing business export files.
 - **Ready for 30+ languages**: protocol, fields, units and error codes are explicit; a new binding only needs a JSON client and file reading.
 
 ## Architecture
@@ -49,7 +49,7 @@ projectdiscovery/katana v1.9.0 (Go, MIT)  bin/katana.exe
 
 See [docs/API.md](docs/API.md) for full parameters and fields.
 
-## 18 real-world demos
+## 20 real-world demos
 
 | ID | Demo | Type | Use case | Live result |
 | --- | --- | --- | --- | --- |
@@ -71,6 +71,8 @@ See [docs/API.md](docs/API.md) for full parameters and fields.
 | 1556 | SurfaceMixBoard | LCL GUI | Category mix and top-host board | 324 endpoints / 6 cats / 45 hosts |
 | 1557 | RemediationPlanner | LCL GUI | Prioritized P1/P2/P3 security plan | P1 4 / P2 2 / P3 2 |
 | 1558 | DelphiCompat | Delphi | Delphi 37 Win64 compatibility flow | 12/12 |
+| 1592 | BrokenEndpointFinder | LCL GUI | Broken endpoint finder (4xx/5xx/fetch errors) | 10 fetched, 1 HTTP 404 anomaly |
+| 1593 | HostBudgetPlanner | LCL GUI | Host aggregation and crawl budget planner | 45 hosts / 324 endpoints, top www.python.org |
 
 Build/run instructions are in [demos/pascal/README.md](demos/pascal/README.md).
 

@@ -2,7 +2,7 @@
 
 [English](README_en.md)
 
-**把 projectdiscovery/katana v1.9.0 接入 LingoFuse 语言无关 JSON 协议，并配套完整 Pascal 客户端与 18 个真实应用 Demo 的爬虫/资产测绘引擎。**
+**把 projectdiscovery/katana v1.9.0 接入 LingoFuse 语言无关 JSON 协议，并配套完整 Pascal 客户端与 20 个真实应用 Demo 的爬虫/资产测绘引擎。**
 
 [![GitHub stars](https://img.shields.io/badge/upstream-katana%20%E2%98%8518k-blue)](https://github.com/projectdiscovery/katana)
 ![backend](https://img.shields.io/badge/katana-v1.9.0-green)
@@ -16,7 +16,7 @@
 
 - **8 个业务 API**：`crawl`、`endpoints`、`forms`、`tech`、`security`、`scope`、`sitemap`、`batch`，共享同一 JSON 请求/响应包络。
 - **零拷贝大对象**：`save_blob=true` 把完整规范化 JSON 或 sitemap XML 落盘 spool，只回传路径、大小、SHA-256；Pascal 用 `TKatanaBlobView` 只读映射。
-- **18 个真实应用 Demo**：1 个 CLI 工作台 + 16 个 Lazarus/FPC LCL 桌面程序 + 1 个 Delphi 控制台程序，全部对真实公网站点实跑并产出业务导出文件。
+- **20 个真实应用 Demo**：1 个 CLI 工作台 + 18 个 Lazarus/FPC LCL 桌面程序 + 1 个 Delphi 控制台程序，全部对真实公网站点实跑并产出业务导出文件。
 - **为 30+ 语言预留**：协议、字段、错误码与单位全部显式化，新增语言只需一个 JSON 客户端和文件读取能力。
 
 ## 架构
@@ -49,7 +49,7 @@ projectdiscovery/katana v1.9.0 (Go, MIT)  bin/katana.exe
 
 完整参数与字段见 [docs/API.md](docs/API.md)。
 
-## 18 个真实应用 Demo
+## 20 个真实应用 Demo
 
 | 编号 | Demo | 类型 | 应用场景 | 实跑结果 |
 | --- | --- | --- | --- | --- |
@@ -71,6 +71,8 @@ projectdiscovery/katana v1.9.0 (Go, MIT)  bin/katana.exe
 | 1556 | SurfaceMixBoard | LCL GUI | 端点分类与主机分布看板 | 324 端点 / 6 类 / 45 主机 |
 | 1557 | RemediationPlanner | LCL GUI | P1/P2/P3 修复优先级计划 | P1 4 / P2 2 / P3 2 |
 | 1558 | DelphiCompat | Delphi | Delphi 37 Win64 兼容示例 | 12/12 |
+| 1592 | BrokenEndpointFinder | LCL GUI | 异常端点侦察：4xx/5xx/抓取错误修复清单 | 抓取 10 端点，发现 1 个 HTTP 404 异常 |
+| 1593 | HostBudgetPlanner | LCL GUI | 主机预算规划：端点聚合与抓取页数分配 | 45 主机 / 324 端点，优先 www.python.org |
 
 构建与运行方式见 [demos/pascal/README.md](demos/pascal/README.md)。
 
@@ -109,7 +111,7 @@ katana_lf_service.py       LingoFuse 服务入口
 src/katana/                参数校验、规则、引擎、协议桥、规范化
 config/service.json        服务配置（App Katana / ipc:katana）
 clients/pascal/            官方 Pascal 客户端（7 单元 + lf）
-demos/pascal/              18 个 Demo 源码、Common、screenshots、LEDGER
+demos/pascal/              20 个 Demo 源码、Common、screenshots、LEDGER
 deploy/                    构建时放入 katana.exe 与 LingoFuse DLL（不提交二进制）
 docs/                      API、构建运行、Pascal 客户端、生态说明
 scripts/                   服务启动与上游构建辅助脚本

@@ -64,7 +64,9 @@ $projects = @(
     '_1554_zKatana_QueryParamAudit\_1554_zKatana_QueryParamAudit.lpi',
     '_1555_zKatana_BlobArchive\_1555_zKatana_BlobArchive.lpi',
     '_1556_zKatana_SurfaceMixBoard\_1556_zKatana_SurfaceMixBoard.lpi',
-    '_1557_zKatana_RemediationPlanner\_1557_zKatana_RemediationPlanner.lpi'
+    '_1557_zKatana_RemediationPlanner\_1557_zKatana_RemediationPlanner.lpi',
+    '_1592_zKatana_BrokenEndpointFinder\_1592_zKatana_BrokenEndpointFinder.lpi',
+    '_1593_zKatana_HostBudgetPlanner\_1593_zKatana_HostBudgetPlanner.lpi'
 )
 Push-Location $root
 try {

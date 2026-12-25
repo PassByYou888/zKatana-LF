@@ -1,0 +1,10 @@
+{
+  "app": "Katana",
+  "endpoint": "ipc:katana",
+  "version": "0.1.0",
+  "spool_dir": "",
+  "max_parallel": 3,
+  "job_timeout_s": 150,
+  "worker_exe": "",
+  "log_dir": ""
+}

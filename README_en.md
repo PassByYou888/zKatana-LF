@@ -1,5 +1,9 @@
 # zKatana-LF
 
+> **Z-series open-source navigation**: this project is part of the Z-series open-source ecosystem. Project entry [zpascal.net](https://zpascal.net) · Capability and download overview [zpascal.net](https://zpascal.net/) · Desktop workbench [Z-Studio](https://zpascal.net/zstudio.html) · GitHub [@PassByYou888](https://github.com/PassByYou888) · Feedback [Issues](https://github.com/PassByYou888/zKatana-LF/issues)
+
+> Chinese version: [README.md](README.md) | English version: [README_en.md](README_en.md)
+
 [Chinese](README.md)
 
 **projectdiscovery/katana v1.9.0 behind a language-neutral LingoFuse JSON protocol, with a first-class Pascal client and 20 real-world demos for crawling, URL discovery and security surface mapping.**

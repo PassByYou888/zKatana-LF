@@ -54,7 +54,7 @@
     </Target>
     <SearchPaths>
       <IncludeFiles Value="$(ProjOutDir)"/>
-      <OtherUnitFiles Value="..\Common;..\Common\lf;..\Temp\zcore"/>
+      <OtherUnitFiles Value="..\Common;..\Common\lf;..\zcore"/>
       <UnitOutputDirectory Value="..\Temp\dcu\_1547_zKatana_SecurityHeaderAudit"/>
     </SearchPaths>
     <Parsing>

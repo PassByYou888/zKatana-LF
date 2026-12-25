@@ -58,7 +58,7 @@ Expected tails: `SMOKE_OK 16/16` and `LF_SMOKE_OK 20/20`.
 
 ## 5. Pascal demos
 
-See `demos\pascal\README.md`. Set `Z_CORE_DIR` to the directory holding `Z.Core.pas` (the `zcore` folder from the z-series repository) and run:
+See `demos\pascal\README.md`. The complete Z core library is bundled in the repository under `demos\pascal\zcore` (no external path is needed). Run:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\demos\pascal\build_demo.ps1

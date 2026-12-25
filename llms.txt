@@ -1,0 +1,42 @@
+# zKatana-LF
+
+> projectdiscovery/katana v1.9.0 exposed to Pascal (and future languages) through LingoFuse. App "Katana", endpoint ipc:katana, JSON envelope v1.
+
+## What it provides
+
+- `katana.info` / `katana.health` / `katana.ping`: service discovery, backend readiness and counters.
+- `katana.crawl`: crawl a URL and normalize katana JSONL into endpoints, status counts, hosts and per-item metadata.
+- `katana.endpoints`: classify endpoints into 13 categories (api, js, css, image, font, doc, archive, admin, sensitive, form, page, other) and count query params.
+- `katana.forms`: form methods, actions, enctypes, parameters and pages covering forms.
+- `katana.tech`: technology fingerprints per page, aggregated by technology name.
+- `katana.security`: sensitive-surface rules plus six security response headers, risk score and rating.
+- `katana.scope`: registrable roots, discovered domains and in-scope vs out-of-scope endpoint counts.
+- `katana.sitemap`: standard `<urlset>` XML from fetched page endpoints.
+- `katana.batch`: multi-target recon for 2-10 targets with per-target counters.
+- `save_blob=true`: normalized result JSON or sitemap XML written to spool for zero-copy mapping in Pascal.
+- Seven Pascal client units under `clients/pascal/`; FPC 3.2.2 and Delphi 37 compatible.
+
+## Demos
+
+- 1 CLI workbench: 1541 AllInOne.
+- 16 Lazarus/FPC real-world GUI demos: 1542 SiteInventory, 1543 ApiFinder, 1544 JsScout, 1545 FormMapper, 1546 TechFingerprint, 1547 SecurityHeaderAudit, 1548 SensitiveSurfaceFinder, 1549 SitemapPublisher, 1550 ScopeBoundaryAudit, 1551 BatchRecon, 1552 DepthCompare, 1553 RateLimitBench, 1554 QueryParamAudit, 1555 BlobArchive, 1556 SurfaceMixBoard, 1557 RemediationPlanner.
+- 1 Delphi compatibility demo: 1558 DelphiCompat.
+- Demo sources and real screenshots: `demos/pascal/`.
+- Demo evidence: 1541 CLI `CLI_ALL 14/14`; 1542-1557 exit code 0 with `DEMO_OK`, real exports; 1558 prints `DELPHI_COMPAT 12/12`, `DELPHI_COMPAT_OK`.
+
+## Entry points
+
+- `README.md` / `README_en.md`: overview, API summary, build steps, demo matrix.
+- `docs/API.md`: request/response fields, parameter ranges and error codes.
+- `docs/PASCAL_CLIENT.md`: Pascal units, facade, blob usage, compile notes.
+- `docs/BUILD_AND_RUN.md`: environment, katana build, service start, smoke, demo build/run.
+- `docs/ECOSYSTEM.md`: position among z-series crawler bridges and katana.
+- `THIRD_PARTY_NOTICES.md`: licenses and runtime dependencies.
+- `tests/lf_client_smoke.py`: 20-check LingoFuse service smoke.
+- `tests/katana_smoke_upstream.py`: 16-check upstream katana CLI smoke.
+
+## Dependency boundaries
+
+- Go: projectdiscovery/katana v1.9.0 plus module dependencies; no GPU, no model weights. A standalone `katana.exe` is built locally and not committed.
+- LingoFuse runtime DLLs and Python package are local installations, not committed.
+- Pascal demos need FPC 3.2.2, Lazarus LCL and local Z core units; Delphi 37 is optional for 1558.

@@ -4,10 +4,12 @@ program zKatana_SurfaceMixBoard;
 
 uses
   Interfaces, Forms, zKatanaSurfaceMixBoard.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF Surface Mix Board';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaSurfaceMixBoard, frmKatanaSurfaceMixBoard);
   Application.Run;

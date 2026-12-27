@@ -4,10 +4,12 @@ program zKatana_BrokenEndpointFinder;
 
 uses
   Interfaces, Forms, zKatanaBrokenEndpointFinder.Form;
+{$R *.res}
 
 begin
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Title := 'zKatana-LF Broken Endpoint Finder';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaBrokenEndpointFinder, frmKatanaBrokenEndpointFinder);
   Application.Run;

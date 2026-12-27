@@ -4,10 +4,12 @@ program zKatana_BatchRecon;
 
 uses
   Interfaces, Forms, zKatanaBatchRecon.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF Batch Recon';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaBatchRecon, frmKatanaBatchRecon);
   Application.Run;

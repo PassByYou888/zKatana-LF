@@ -4,10 +4,12 @@ program zKatana_FormMapper;
 
 uses
   Interfaces, Forms, zKatanaFormMapper.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF Form Mapper';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaFormMapper, frmKatanaFormMapper);
   Application.Run;

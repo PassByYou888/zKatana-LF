@@ -6,6 +6,7 @@ object frmKatanaJsScout: TfrmKatanaJsScout
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmKatanaJsScout: TfrmKatanaJsScout
       Height = 36
       Caption = '前端 JS 资产审计'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmKatanaJsScout: TfrmKatanaJsScout
       Height = 22
       Caption = 'zKatana-LF 实际应用 Demo 1544：JS 资源发现 + 体积统计 + CSV'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -102,6 +105,7 @@ object frmKatanaJsScout: TfrmKatanaJsScout
       Height = 22
       Caption = '说明：调用 katana.endpoints(category=js) 找脚本文件，汇总状态、宿主与字节数，导出 js_assets.csv。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -113,6 +117,7 @@ object frmKatanaJsScout: TfrmKatanaJsScout
       Height = 26
       Caption = '就绪：等待执行'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -125,6 +130,7 @@ object frmKatanaJsScout: TfrmKatanaJsScout
       Height = 372
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

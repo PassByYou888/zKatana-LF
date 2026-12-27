@@ -4,10 +4,12 @@ program zKatana_ScopeBoundaryAudit;
 
 uses
   Interfaces, Forms, zKatanaScopeBoundaryAudit.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF Scope Boundary Audit';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaScopeBoundaryAudit, frmKatanaScopeBoundaryAudit);
   Application.Run;

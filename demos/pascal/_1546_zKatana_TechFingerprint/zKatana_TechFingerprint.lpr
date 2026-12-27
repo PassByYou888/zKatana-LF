@@ -4,10 +4,12 @@ program zKatana_TechFingerprint;
 
 uses
   Interfaces, Forms, zKatanaTechFingerprint.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF Tech Fingerprint';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaTechFingerprint, frmKatanaTechFingerprint);
   Application.Run;

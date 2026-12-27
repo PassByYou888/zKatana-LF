@@ -4,10 +4,12 @@ program zKatana_SitemapPublisher;
 
 uses
   Interfaces, Forms, zKatanaSitemapPublisher.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF Sitemap Publisher';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaSitemapPublisher, frmKatanaSitemapPublisher);
   Application.Run;

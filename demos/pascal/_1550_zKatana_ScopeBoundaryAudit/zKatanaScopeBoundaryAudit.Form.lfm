@@ -6,6 +6,7 @@ object frmKatanaScopeBoundaryAudit: TfrmKatanaScopeBoundaryAudit
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmKatanaScopeBoundaryAudit: TfrmKatanaScopeBoundaryAudit
       Height = 36
       Caption = '抓取边界审计'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmKatanaScopeBoundaryAudit: TfrmKatanaScopeBoundaryAudit
       Height = 22
       Caption = 'zKatana-LF 实际应用 Demo 1550：注册域边界判定 + 域名清单 + CSV'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -102,6 +105,7 @@ object frmKatanaScopeBoundaryAudit: TfrmKatanaScopeBoundaryAudit
       Height = 22
       Caption = '说明：调用 katana.scope，按注册域比对每个端点的主机，导出 scope_domains.csv 并列出站外域名。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -113,6 +117,7 @@ object frmKatanaScopeBoundaryAudit: TfrmKatanaScopeBoundaryAudit
       Height = 26
       Caption = '就绪：等待执行'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -125,6 +130,7 @@ object frmKatanaScopeBoundaryAudit: TfrmKatanaScopeBoundaryAudit
       Height = 372
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

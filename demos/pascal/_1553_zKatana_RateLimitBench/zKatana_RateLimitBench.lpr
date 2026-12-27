@@ -4,10 +4,12 @@ program zKatana_RateLimitBench;
 
 uses
   Interfaces, Forms, zKatanaRateLimitBench.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF Rate Limit Bench';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaRateLimitBench, frmKatanaRateLimitBench);
   Application.Run;

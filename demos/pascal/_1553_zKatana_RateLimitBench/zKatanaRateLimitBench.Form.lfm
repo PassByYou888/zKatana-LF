@@ -6,6 +6,7 @@ object frmKatanaRateLimitBench: TfrmKatanaRateLimitBench
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmKatanaRateLimitBench: TfrmKatanaRateLimitBench
       Height = 36
       Caption = '限速与并发基准'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmKatanaRateLimitBench: TfrmKatanaRateLimitBench
       Height = 22
       Caption = 'zKatana-LF 实际应用 Demo 1553：rate_limit/concurrency 实验 + CSV'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -102,6 +105,7 @@ object frmKatanaRateLimitBench: TfrmKatanaRateLimitBench
       Height = 22
       Caption = '说明：同一站点分别用 rate=6/concurrency=2 与 rate=30/concurrency=5 抓取，对比耗时、端点与已抓取数，导出 rate_bench.csv。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -113,6 +117,7 @@ object frmKatanaRateLimitBench: TfrmKatanaRateLimitBench
       Height = 26
       Caption = '就绪：等待执行'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -125,6 +130,7 @@ object frmKatanaRateLimitBench: TfrmKatanaRateLimitBench
       Height = 372
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

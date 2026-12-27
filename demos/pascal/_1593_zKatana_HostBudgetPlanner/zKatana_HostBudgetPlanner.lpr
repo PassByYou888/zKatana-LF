@@ -4,10 +4,12 @@ program zKatana_HostBudgetPlanner;
 
 uses
   Interfaces, Forms, zKatanaHostBudgetPlanner.Form;
+{$R *.res}
 
 begin
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Title := 'zKatana-LF Host Budget Planner';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaHostBudgetPlanner, frmKatanaHostBudgetPlanner);
   Application.Run;

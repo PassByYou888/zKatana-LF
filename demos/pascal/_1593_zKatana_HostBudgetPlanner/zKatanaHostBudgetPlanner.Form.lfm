@@ -6,6 +6,7 @@ object frmKatanaHostBudgetPlanner: TfrmKatanaHostBudgetPlanner
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmKatanaHostBudgetPlanner: TfrmKatanaHostBudgetPlanner
       Height = 36
       Caption = '主机预算规划器'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmKatanaHostBudgetPlanner: TfrmKatanaHostBudgetPlanner
       Height = 22
       Caption = 'zKatana-LF 实际应用 Demo 1593：抓取结果按主机聚合 + 预算页数分配 + 优先级 CSV'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -102,6 +105,7 @@ object frmKatanaHostBudgetPlanner: TfrmKatanaHostBudgetPlanner
       Height = 22
       Caption = '说明：抓取入口后按主机名聚合端点数量，按端点数占比估算每个主机的建议抓取页数，按数量降序导出 host_budget.csv。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -113,6 +117,7 @@ object frmKatanaHostBudgetPlanner: TfrmKatanaHostBudgetPlanner
       Height = 26
       Caption = '就绪：等待执行'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -125,6 +130,7 @@ object frmKatanaHostBudgetPlanner: TfrmKatanaHostBudgetPlanner
       Height = 372
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

@@ -4,10 +4,12 @@ program zKatana_QueryParamAudit;
 
 uses
   Interfaces, Forms, zKatanaQueryParamAudit.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF Query Param Audit';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaQueryParamAudit, frmKatanaQueryParamAudit);
   Application.Run;

@@ -4,10 +4,12 @@ program zKatana_BlobArchive;
 
 uses
   Interfaces, Forms, zKatanaBlobArchive.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF Blob Archive';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaBlobArchive, frmKatanaBlobArchive);
   Application.Run;

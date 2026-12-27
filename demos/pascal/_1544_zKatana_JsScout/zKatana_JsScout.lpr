@@ -4,10 +4,12 @@ program zKatana_JsScout;
 
 uses
   Interfaces, Forms, zKatanaJsScout.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF JS Asset Scout';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaJsScout, frmKatanaJsScout);
   Application.Run;

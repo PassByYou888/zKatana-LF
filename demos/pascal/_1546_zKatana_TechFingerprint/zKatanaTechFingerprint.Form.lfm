@@ -6,6 +6,7 @@ object frmKatanaTechFingerprint: TfrmKatanaTechFingerprint
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmKatanaTechFingerprint: TfrmKatanaTechFingerprint
       Height = 36
       Caption = '技术栈指纹识别'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmKatanaTechFingerprint: TfrmKatanaTechFingerprint
       Height = 22
       Caption = 'zKatana-LF 实际应用 Demo 1546：katana -td 技术识别 + 组件清单 + CSV'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -102,6 +105,7 @@ object frmKatanaTechFingerprint: TfrmKatanaTechFingerprint
       Height = 22
       Caption = '说明：调用 katana.tech 识别 React/Swagger UI/jQuery 等技术，记录命中页面数与样例页面，导出 tech_stack.csv。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -113,6 +117,7 @@ object frmKatanaTechFingerprint: TfrmKatanaTechFingerprint
       Height = 26
       Caption = '就绪：等待执行'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -125,6 +130,7 @@ object frmKatanaTechFingerprint: TfrmKatanaTechFingerprint
       Height = 372
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

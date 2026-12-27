@@ -4,10 +4,12 @@ program zKatana_ApiFinder;
 
 uses
   Interfaces, Forms, zKatanaApiFinder.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF API Finder';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaApiFinder, frmKatanaApiFinder);
   Application.Run;

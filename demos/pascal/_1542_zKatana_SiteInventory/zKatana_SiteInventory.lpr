@@ -4,10 +4,12 @@ program zKatana_SiteInventory;
 
 uses
   Interfaces, Forms, zKatanaSiteInventory.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zKatana-LF Site Inventory';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmKatanaSiteInventory, frmKatanaSiteInventory);
   Application.Run;
